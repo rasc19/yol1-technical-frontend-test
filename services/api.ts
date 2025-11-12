@@ -1,5 +1,4 @@
-
-const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'https://d7837e65b8d4.ngrok-free.app';
+const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:3000';
 
 interface ApiResponse<T> {
   success: boolean;

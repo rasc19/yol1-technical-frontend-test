@@ -18,6 +18,7 @@ Yol1 - Technical Test
    # o, si prefieres Yarn:
    yarn install
    ```
+
 3. Inicia el servidor de desarrollo:
    ```bash
    npm run ios
